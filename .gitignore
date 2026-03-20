@@ -1,0 +1,18 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Large files/Artifacts
+dashboard_screenshot.jpg
+test_dashboard.jpg
+test_server_logs.txt
+empty_logs.txt
+
+# Virtual environments
+venv/
+.env/
+
+# IDE files
+.vscode/
+.idea/
